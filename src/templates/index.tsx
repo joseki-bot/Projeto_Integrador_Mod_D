@@ -1,16 +1,22 @@
+
 import { Rodape } from "../componentes/Footer/Rodape";
 import { Logo } from "../componentes/Heading/Logo";
 import { Nave } from "../componentes/Heading/Nave";
-import { Inicio } from "../paginas/Inicio";
+import Laranja from "../paginas/Receitas/Bolos/Laranja";
 
-export default function Templates() {
+
+type TemplatesProps = {
+  children: React.ReactNode;
+};
+
+export default function Templates({ children }: TemplatesProps) {
   return (
     <>
       <Logo />
       <Nave />
 
       <main>
-        <BoloLaranja />
+        <Laranja />
       </main>
 
       <Rodape />
