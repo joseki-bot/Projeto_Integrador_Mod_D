@@ -9,11 +9,11 @@ export function ModoPreparo({ Texto }: ModoPreparoProps) {
         <div className={style.caixa}>
             <ol>
                 {Texto.map((passo, i) => (
-                    <li key={i}>
-                        <div className={style.CaixaTexto}>
+                    <div className={style.CaixaTexto}>
+                        <li key={i} className={style.Lista}>
                             {passo}
-                        </div>
-                    </li>
+                        </li>
+                    </div>
                 ))}
             </ol>
         </div>

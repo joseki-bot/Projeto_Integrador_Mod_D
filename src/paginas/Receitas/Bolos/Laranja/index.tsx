@@ -1,5 +1,7 @@
 import Ingredientes from "../../../../componentes/Body/Ingredientes";
 import { ModoPreparo } from "../../../../componentes/Body/ModoPreparo";
+import { TituloEsquerda } from "../../../../componentes/Body/Titulos/TituloEsquerda";
+import { TituloCentro } from "../../../../componentes/Body/Titulos/TitulosCentro";
 
 export default function Laranja() {
 
@@ -66,6 +68,9 @@ export default function Laranja() {
     },
   ];
 
+  
+
+
   const Passos = [
     "Preaqueça o forno a 180 °C.",
     "Misture os ovos com o açúcar.",
@@ -78,7 +83,15 @@ export default function Laranja() {
     <>
       <Ingredientes Partes={Partes} />
 
+      <TituloCentro Titulo="Modo de Preparo:" />
+
+      <TituloEsquerda Titulo = "Massa:" />
+
       <ModoPreparo Texto={Passos} />
+
+
+      
+
     </>
   );
 }
