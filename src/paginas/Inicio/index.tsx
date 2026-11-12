@@ -1,4 +1,5 @@
 /*=== PÁGINA INICIO === */
+import { Link } from "react-router-dom";
 
 import { Details } from "../../componentes/Body/Details";
 import { Receita } from "../../componentes/Body/Receita";
@@ -7,12 +8,15 @@ import { Receita } from "../../componentes/Body/Receita";
 export function Inicio() {
   return (
     <div className="a">
-
+      
       <Details titulo="Bolos">
-        <Receita 
-          nome="Bolo de Laranja"
-          imagem="./receita/bolo/Laranja.png">
-        </Receita>
+        
+        <Link to= "/receitas/bolos/laranja">
+          <Receita 
+            nome="Bolo de Laranja"
+            imagem="./receita/bolo/Laranja.png">
+          </Receita>
+        </Link>
 
         <Receita 
           nome="Bolo de Laranja"

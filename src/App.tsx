@@ -1,8 +1,9 @@
-import "./padrao/global.css";
-import "./padrao/theme.css";
-
-import Templates from "./templates";
+import { MainRouter } from './rotas';
+import './padrao/global.css';
+import './padrao/theme.css';
 
 export default function App() {
-  return <Templates />;
+  return (
+      <MainRouter />
+  );
 }
