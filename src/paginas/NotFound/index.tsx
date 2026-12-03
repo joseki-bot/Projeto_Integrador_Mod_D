@@ -7,14 +7,13 @@ import { House } from "lucide-react";
 export default function NotFound() {
   return (
     <>
-      <R_404 Titulo= "404" />
-        
-      <Imgagem_Centro Caminho = "./pato/pato_1.png" />
+      <R_404 Titulo="404" />
 
-      <Paragrafo Texto ="Receita não encontrada, Por Favor volta ao Inicio" />
+      <Imgagem_Centro Caminho="./pato/pato_1.png" />
 
-      <Botao Texto= "Inicio" Icone={<House />} />
+      <Paragrafo Texto="Receita não encontrada, Por Favor volta ao Inicio" />
 
+      <Botao Texto="Inicio" Icone={<House />} />
     </>
   );
 }
