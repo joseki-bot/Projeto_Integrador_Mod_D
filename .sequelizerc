@@ -1,0 +1,8 @@
+const path = require("path");
+
+module.exports = {
+  config: path.resolve("BancoDados", "configs", "config.cjs"),
+  "models-path": path.resolve("BancoDados", "apps", "models"),
+  "seeders-path": path.resolve("BancoDados", "database", "seeders"),
+  "migrations-path": path.resolve("BancoDados", "database", "migrations"),
+};
