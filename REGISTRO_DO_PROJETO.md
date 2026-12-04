@@ -1,0 +1,26 @@
+=========================================
+=== REGISTRO INICIADO NO DIA 3/12/26 ===
+=========================================
+
+    Estou fazendo esse regitro para anotar oque eu fiz no dia do projeto.
+
+Isso ajuda para me localizar noque eu já fiz e como era a minha ideia
+
+Esse projeto já tem baste coisa, ele precisa de tudo oque o professor passou e tals, eu comecei a parte fráfia a um tempo, já tenho bem dizer tudo pronto, mas somente a parte do celular, ainda tenho que ajeita para table e monitor e fazer o light mode
+
+Oque eu comecei a fazer onde (02/12/26) foi a parte do banco de dados, está funcionando, os dados que eu decidir salvar são
+
+nome_receita = alto explicativo
+
+onde_foi_pega = Aqui é para dizer o formato que eu achei a receita, se foi em um Reels, Short, TicTok, Vídeo do YouTube, em um site ou etc..
+
+nome_chef: isso é mais para caso vídeos, coloca o @ do cara que vez a receita
+
+descricao: isso é mais sobre minha experiencia de como foi fazer a receita, estrou com preguiça de refazer ela
+
+quantidade_ingredientes: isso aqui são para os tipos de ingredientes que a recieta leva, tipo Limão, farinha, ovo. Ia ser isso, mas ia fizarr muita coisa em um único item da lista, estão agora é mais para colocar a soma de cara item individual
+
+data_criacao = o dia que eu fiz a receita
+
+--
+Para eu do futuro, tem que testar o banco, colocando dados e tals, e LEMBRA DE PEGAR O .ENV
