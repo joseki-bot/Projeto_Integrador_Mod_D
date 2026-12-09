@@ -24,3 +24,9 @@ data_criacao = o dia que eu fiz a receita
 
 --
 Para eu do futuro, tem que testar o banco, colocando dados e tals, e LEMBRA DE PEGAR O .ENV
+===================================================================================
+
+
+===================================================================================
+09/12/2026
+    Voltei a fazer a parte vizual, terminei de colocar o modo de preparo para o bolo de laranja, agora iniciei um novo folder em /componentes/Body/Imagem, aqui vou colocar a imagem de como ficou a minha receita
