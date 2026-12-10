@@ -76,4 +76,17 @@ subtitulo:`
   pt-2
 `,
 
+
+  /* === RESPONSIVIDADE === */
+  caixa_Resp:`
+  `,
+
+  Titulo_Resp:`
+    md:bg-[var(--Destaque)]
+  `,
+
+  T_Resp:`
+    md:text-[2rem]
+  `,
+
 };

@@ -18,27 +18,32 @@ type Props = {
 export default function Ingredientes({ Partes }: Props) {
     return (
         <section>
-            <div className={style.caixa}>
+            <div className={`${style.caixa} ${style.caixa_Resp}`}>
 
-                <div className={style.Titulo}>
-                    <h1 className={style.T}>INGREDIENTES:</h1>
+                <div className={`${style.Titulo} ${style.Titulo_Resp}`}>
+                    <h1 className={`${style.T} ${style.T_Resp}`}>INGREDIENTES:</h1>
                 </div>
 
-                <div className={style.AreaIngredientes}>
+                <div className={`${style.AreaIngredientes} ${style.AreaIngredientes_Resp}`}>
                     {Partes.map((parte, index) => (
-                        <div key={index} className={`${style.Ingrediente} ${
-                        parte.largo ? style.IngredienteLargo : "" }`} >
+                        <div key={index} className={`
+                            ${style.Ingrediente} ${style.Ingrediente_Resp} ${ parte.largo ? style.IngredienteLargo : "" }`
+                        } >
 
-                            <h2 className={style.Ti_Ingrediente}>{parte.titulo}</h2>
+                            <h2 className={`${style.Ti_Ingrediente} ${style.Ti_Ingrediente_Resp}`}>
+                                {parte.titulo}
+                            </h2>
 
-                            <ul className={style.Lista}>
+                            <ul className={`${style.Lista} ${style.Lista_Resp}`}>
                                 {parte.ingredientes.map((ingrediente, i) => (
                                     <li key={i}>
                                         {typeof ingrediente === "string" ? (
                                             ingrediente
                                         ) : (
                                             <>
-                                                <h3 className={style.subtitulo}>{ingrediente.subtitulo}</h3>
+                                                <h3 className={`${style.subtitulo} ${style.subtitulo_Resp}`}>
+                                                    {ingrediente.subtitulo}
+                                                </h3>
 
                                                 <ul>
                                                     {ingrediente.ingredientes.map((item, j) => (

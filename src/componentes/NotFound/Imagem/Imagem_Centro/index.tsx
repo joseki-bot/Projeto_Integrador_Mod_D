@@ -7,9 +7,9 @@ type ImgProps = {
 export default function Imgagem_Centro({Caminho}: ImgProps) {
   return (
     <>
-        <div className={style.caixa}>
+        <div className={`${style.caixa} ${style.caixa_Resp}`}>
 
-          <img className={style.imagem} src={Caminho} alt="" />
+          <img className={`${style.imagem} ${style.imagem_Resp}`} src={Caminho} alt="" />
 
         </div>
     </>

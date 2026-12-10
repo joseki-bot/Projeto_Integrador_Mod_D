@@ -26,4 +26,19 @@ export const style = {
         items-center
         gap-1
     `,
+
+
+    /* === RESPONSIVIDADE === */
+    caixa_Resp:`
+    `,
+
+    botao_Resp:`
+        md:px-4
+        md:py-4
+    `,
+
+    texto_Resp:`
+        md:gap-3
+        md:text-[1.2rem]
+    `,
 };

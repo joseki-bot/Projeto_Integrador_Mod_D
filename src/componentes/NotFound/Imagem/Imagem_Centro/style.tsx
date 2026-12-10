@@ -14,4 +14,15 @@ export const style = {
         shadow-xl
         text-bold
     `,
+
+
+    /* === RESPONSIVIDADE === */
+
+    caixa_Resp:`
+        md:mt-7
+    `,
+
+    imagem_Resp:`
+        md:w-60
+    `,
 };

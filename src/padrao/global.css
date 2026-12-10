@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "./theme.css";
+@import "./texto.css";
 
 * {
   box-sizing: border-box;
@@ -41,19 +43,12 @@ img {
 }
 /* ======================================= */
 
-/* Tamanho padrão dos títulos */
-h1 {
-  font-size: clamp(1.5rem, 3vw, 2.5rem);
-}
-
-/* Tamanho padrão dos textos */
 @layer base {
-  p {
-    font-size: clamp(0.875rem, 1.2vw, 1rem);
+  h1 {
+    font-size: var(--Fonte-Titulo);
   }
-}
 
-/* Espaçamento padrão das seções */
-section {
-  padding: clamp(1rem, 3vw, 2rem);
+  p {
+    font-size: var(--Fonte-Texto-Pequeno);
+  }
 }
