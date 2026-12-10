@@ -7,20 +7,16 @@ type CategoriaProps = {
 
 export function Details({ titulo, children }: CategoriaProps) {
   return (
-    <div className={style.Deta}>
-
-      <div className={style.D2}>
+    <div className={`${style.Deta} ${style.Deta_Resp}`}>
+      <div className={`${style.D2} ${style.D2_Resp}`}>
         <details>
+          <summary className={`${style.su} ${style.su_Resp}`}>{titulo}</summary>
 
-          <summary className={style.su}>{titulo}</summary>
-
-          <div className={style.Conteudo}>
+          <div className={`${style.Conteudo} ${style.Conteudo_Resp}`}>
             {children}
           </div>
-
         </details>
       </div>
-
     </div>
   );
 }

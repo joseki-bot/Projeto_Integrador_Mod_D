@@ -3,13 +3,13 @@ import { style } from "./style";
 
 export function Rodape() {
   return (
-    <div className={style.pe}>
+    <div className={`${style.pe} ${style.pe_Resp}`}>
       <footer>
-        <div className={style.texto}>
-        <h3>TODOS OS DIREITOS RESERVADOS</h3>
-        <h3>
-          José <Copyright />
-        </h3>
+        <div className={`${style.texto} ${style.texto_Resp}`}>
+          <h3>TODOS OS DIREITOS RESERVADOS</h3>
+          <h3>
+            José <Copyright />
+          </h3>
         </div>
       </footer>
     </div>

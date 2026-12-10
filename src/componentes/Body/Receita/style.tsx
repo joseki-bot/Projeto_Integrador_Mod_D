@@ -30,4 +30,22 @@ export const style = {
   h-full 
   w-auto
   `,
+
+  /*=== RESPONSIVIDADE === */
+  Receita_Resp: `
+    md:rounded-3xl
+  `,
+
+  Texto_Resp: `
+    md:p-2
+    md:border-b-[4px]
+  `,
+
+  image_Resp: `
+
+  `,
+
+  imagem_Resp: `
+    
+  `,
 };

@@ -12,12 +12,12 @@ export const style = {
     text-[var(--Cor-Fonte)] 
     rounded-b-2xl
   `,
-  
+
   links: `
     flex 
     gap-[1.2rem]
   `,
-  
+
   link: `
     text-[var(--Cor-Fonte)] 
     no-underline 
@@ -27,5 +27,20 @@ export const style = {
     border-[var(--Cor-Fonte)] 
     rounded-2xl 
     p-2
+  `,
+
+  /*=== RESPONSIVIDADE === */
+
+  nave_Resp: `
+    md:rounded-b-3xl
+  `,
+
+  links_Resp: `
+    md:gap-[2rem]
+  `,
+
+  link_Resp: `
+    md:px-4
+    md:py-2
   `,
 };

@@ -38,4 +38,26 @@ export const style = {
     bg-[var(--Bg-Link)]
     text-[var(--Cor-Fonte)]
   `,
+
+  /* === RESPONSIVIDADE === */
+  Deta_Resp: `
+    md:px-10
+    md:mt-15
+  `,
+
+  D2_Resp: `
+    md:rounded-3xl
+    md:shadow-[0_0_30px_var(--Cor-Sombra)]
+  `,
+
+  su_Resp: `
+    md:text-4xl
+    md:py-4
+  `,
+
+  Conteudo_Resp: `
+    md:grid-cols-3
+    md:gap-6
+    md:p-5
+  `,
 };

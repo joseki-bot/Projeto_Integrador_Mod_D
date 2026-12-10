@@ -1,5 +1,5 @@
 export const style = {
-    A: `
+  A: `
     flex
     items-center
     justify-center
@@ -9,5 +9,9 @@ export const style = {
     text-4xl
     text-[var(--Cor-Fonte)]
 `,
-    
+
+  /*=== RESPONSIVIDADE === */
+  A_Resp: `
+    md:text-6xl
+  `,
 };

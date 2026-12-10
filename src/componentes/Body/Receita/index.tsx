@@ -7,17 +7,18 @@ type ReceitaProps = {
 
 export function Receita({ nome, imagem }: ReceitaProps) {
   return (
-    
-    <div className={style.Receita}>
-      
-      <div className={style.Texto}>
+    <div className={`${style.Receita} ${style.Receita_Resp}`}>
+      <div className={`${style.Texto} ${style.Texto_Resp}`}>
         <h3>{nome}</h3>
       </div>
 
-      <div className={style.image}>
-        <img className={style.imagem} src={imagem} alt={nome} />
+      <div className={`${style.image} ${style.image_Resp}`}>
+        <img
+          className={`${style.imagem} ${style.imagem_Resp}`}
+          src={imagem}
+          alt={nome}
+        />
       </div>
-
     </div>
   );
 }

@@ -27,4 +27,14 @@ export const style = {
     h-full
     object-cover
   `,
+
+  /* === RESPONSIVIDADE === */
+  caixa_Resp: `
+  `,
+
+  imagem_Resp: `
+  `,
+
+  img_Resp: `
+  `,
 };

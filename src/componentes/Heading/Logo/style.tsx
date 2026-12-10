@@ -20,4 +20,17 @@ export const style = {
     font-bold 
     text-xl
   `,
+
+  /*=== RESPONSIVIDADE === */
+  logo_Resp: `
+    md:gap-10
+    md:p-6
+  `,
+
+  imagem_Resp: `
+  `,
+
+  texto_Resp: `
+    md:text-3xl
+  `,
 };

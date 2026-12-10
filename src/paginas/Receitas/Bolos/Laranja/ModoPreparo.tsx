@@ -1,4 +1,4 @@
-import { Imagem } from "../../../../componentes/Body/Imagem";
+import { Img_Receita } from "../../../../componentes/Body/Img_Receita";
 import { ModoPreparo } from "../../../../componentes/Body/ModoPreparo";
 import { TituloDireita } from "../../../../componentes/Body/Titulos/TituloDireita";
 import { TituloEsquerda } from "../../../../componentes/Body/Titulos/TituloEsquerda";
@@ -76,7 +76,7 @@ export function Laranja_ModoPreparo() {
       <TituloCentro Titulo="Finalização:" />
       <ModoPreparo Texto={Finalizar} />
 
-      <Imagem nome="Bolo de Laranja" caminho="/receita/bolo/Laranja.png" />
+      <Img_Receita nome="Bolo de Laranja" caminho="/receita/bolo/Laranja.png" />
     </>
   );
 }

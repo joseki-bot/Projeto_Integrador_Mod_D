@@ -1,5 +1,5 @@
 export const style = {
-    caixa: `
+  caixa: `
         flex
         items-center
         justify-center
@@ -9,10 +9,20 @@ export const style = {
         mt-5
     `,
 
-    t: `
+  t: `
         text-[var(--Cor-Fonte)]
         text-2xl
         text-center
         break-words
+    `,
+
+  /*=== RESPONSIVIDADE === */
+  caixa_Resp: `
+        md:mt-7
+        md:px-12
+    `,
+
+  t_Resp: `
+        md:text-[2rem]
     `,
 };

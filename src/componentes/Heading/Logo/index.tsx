@@ -2,12 +2,16 @@ import { style } from "./style";
 
 export function Logo() {
   return (
-    <div className={style.logo}>
-      <div className={style.imagem}>
-        <img className="w-full h-full object-contain" src="/logo/Logo_B.png" alt="Logo Diário de Receitas" />
+    <div className={`${style.logo} ${style.logo_Resp}`}>
+      <div className={`${style.imagem} ${style.imagem_Resp}`}>
+        <img
+          className="w-full h-full object-contain"
+          src="/logo/Logo_B.png"
+          alt="Logo Diário de Receitas"
+        />
       </div>
 
-      <div className={style.texto}>
+      <div className={`${style.texto} ${style.texto_Resp}`}>
         <h1>
           DIÁRIO DE <br /> RECEITAS
         </h1>
