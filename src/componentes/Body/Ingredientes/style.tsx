@@ -82,11 +82,21 @@ subtitulo:`
   `,
 
   Titulo_Resp:`
-    md:bg-[var(--Destaque)]
   `,
 
   T_Resp:`
-    md:text-[2rem]
+    md:text-[length:var(--Fonte-Titulo-Grande)]
+    md:border-5
   `,
+
+  AreaIngredientes_Resp:`
+    md:mx-15
+  `,
+
+Ingrediente_Resp:`
+  md:bg-[var(--Destaque)]
+  md:border-4
+  md:text-[length:var(--Fonte-Titulo-Grande)]
+`,
 
 };

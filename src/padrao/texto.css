@@ -1,21 +1,29 @@
+
+/* =================================
+   PADRÃO DE TAMANHOS DE FONTES
+================================= */
+
 :root {
-  /* Textos */
-  --Fonte-Texto-Pequeno: clamp(0.875rem, 1.2vw, 1rem);
+  /* Textos gerais */
+  --Fonte-Pequena: clamp(0.875rem, 1.2vw, 1rem);
+  --Fonte-Padrao: clamp(1rem, 1.5vw, 1.125rem);
+  --Fonte-Media: clamp(1.125rem, 1.8vw, 1.3rem);
+
+  /* Títulos */
+  --Fonte-H1: clamp(1.875rem, 3.5vw, 2.5rem);
+  --Fonte-H2: clamp(1.5rem, 2.8vw, 2rem);
+  --Fonte-H3: clamp(1.25rem, 2.2vw, 1.5rem);
+  --Fonte-H4: clamp(1.125rem, 1.8vw, 1.25rem);
+  --Fonte-H5: clamp(1rem, 1.5vw, 1.125rem);
+  --Fonte-H6: clamp(0.875rem, 1.2vw, 1rem);
+
+  /* Elementos específicos */
   --Fonte-Ingrediente: clamp(1rem, 1.5vw, 1.1rem);
-  --Fonte-Lista: clamp(1.125rem, 1.8vw, 1.25rem);
-  --Fonte-Texto-Preparo: clamp(1.1rem, 1.8vw, 1.3rem);
+  --Fonte-Preparo: clamp(1.1rem, 1.8vw, 1.3rem);
   --Fonte-Botao: clamp(1rem, 1.6vw, 1.2rem);
-
-  /* Logo e títulos */
   --Fonte-Logo: clamp(1.25rem, 2.5vw, 1.875rem);
-  --Fonte-Subtitulo: clamp(1.5rem, 2.4vw, 1.875rem);
-  --Fonte-Titulo: clamp(1.5rem, 3vw, 2.5rem);
-  --Fonte-Titulo-Grande: clamp(1.875rem, 3.5vw, 2.25rem);
 
-  /* Títulos especiais */
-  --Fonte-Titulo-404: clamp(2.25rem, 5vw, 3.75rem);
-  --Fonte-Titulo-Ingrediente: clamp(1.875rem, 4.5vw, 4rem);
-
-  /* Parágrafo da página NotFound */
-  --Fonte-Paragrafo-NotFound: clamp(1.5rem, 3vw, 2rem);
+  /* Destaques */
+  --Fonte-Titulo-Grande: clamp(2.25rem, 5vw, 3.75rem);
+  --Fonte-Titulo-Especial: clamp(1.875rem, 4.5vw, 4rem);
 }

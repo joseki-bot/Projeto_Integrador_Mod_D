@@ -36,6 +36,63 @@ footer {
 }
 /* ======================================= */
 
+
+/* =================================
+   PADRÃO GLOBAL DE TEXTOS
+================================= */
+
+@layer base {
+  body {
+    font-size: var(--Fonte-Padrao);
+  }
+
+  h1 {
+    font-size: var(--Fonte-H1);
+  }
+
+  h2 {
+    font-size: var(--Fonte-H2);
+  }
+
+  h3 {
+    font-size: var(--Fonte-H3);
+  }
+
+  h4 {
+    font-size: var(--Fonte-H4);
+  }
+
+  h5 {
+    font-size: var(--Fonte-H5);
+  }
+
+  h6 {
+    font-size: var(--Fonte-H6);
+  }
+
+  p {
+    font-size: var(--Fonte-Padrao);
+  }
+
+  li {
+    font-size: var(--Fonte-Padrao);
+  }
+
+  small {
+    font-size: var(--Fonte-Pequena);
+  }
+
+  button {
+    font-size: var(--Fonte-Botao);
+  }
+
+  span {
+    font-size: inherit;
+  }
+}
+/* ======================================= */
+
+
 /* === RESPONSIVIDADE === */
 img {
   max-width: 100%;
