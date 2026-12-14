@@ -38,7 +38,7 @@ Fiz a parte que a foto da receita aparece no final do site, vou começar a fazer
 
 
 ===================================================================================
-10/1/26
+10/12/26
 
 --
 14h38
@@ -59,4 +59,8 @@ Fiz um novo arquivo no folder do padrao chamado texto.css, ele vai servir para a
 
 Também fiz a resposividade para os seguinte compontes
 - Imagem_Centro (NotFound/Texto)
-- Botao (NotFound/Texto)
+- Botao (NotFound)
+===================================================================================
+
+
+===================================================================================

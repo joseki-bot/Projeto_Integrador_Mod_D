@@ -30,4 +30,29 @@ export const style = {
         list-inside
         pl-6
     `,
+
+
+    /* === RESPONSIVIDADE === */
+    caixa_Resp:`
+        md:px-15
+    `,
+
+    CaixaTexto_Resp:`
+        md:text-[1.5rem]
+        md:mt-4
+        md:border-3
+        md:leading-7
+        md:py-3
+        md: pl-7
+        md:pr-5
+        
+
+    `,
+
+    Lista_Resp:`
+        md:list-decimal
+        md:pl-2
+
+    `,
+
 };

@@ -63,12 +63,12 @@ Ti_Ingrediente: `
 `,
 
 Lista: `
-    mt-2
-    list-disc
-    pl-5
-    space-y-2
-    text-1xl
-    leading-5
+  mt-2
+  list-disc
+  pl-5
+  space-y-2
+  text-[20px]
+  leading-7
 `,
 
 subtitulo:`
@@ -77,7 +77,8 @@ subtitulo:`
 `,
 
 
-  /* === RESPONSIVIDADE === */
+/* === RESPONSIVIDADE === */
+
   caixa_Resp:`
   `,
 
@@ -85,7 +86,7 @@ subtitulo:`
   `,
 
   T_Resp:`
-    md:text-[length:var(--Fonte-Titulo-Grande)]
+    md:text-[length:var(--Fonte-Titulo-Media)]
     md:border-5
   `,
 
@@ -93,10 +94,24 @@ subtitulo:`
     md:mx-15
   `,
 
-Ingrediente_Resp:`
-  md:bg-[var(--Destaque)]
-  md:border-4
-  md:text-[length:var(--Fonte-Titulo-Grande)]
-`,
+  Ingrediente_Resp:`
+    md:border-4
+  `,
+
+  Ti_Ingrediente_Resp:`
+    md:text-[length:var(--Fonte-Titulo)]
+  `,
+
+  Lista_Resp:`
+    md:text-[length:var(--Fonte-Ingrediente)]
+    md:space-y-5
+    md:leading-7
+  `,
+
+  subtitulo_Resp:`
+    md:text-[length:var(--Fonte-Media)]
+    md:mb-1
+  `,
+
 
 };
