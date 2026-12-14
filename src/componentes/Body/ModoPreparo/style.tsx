@@ -43,15 +43,10 @@ export const style = {
         md:border-3
         md:leading-7
         md:py-3
-        md: pl-7
-        md:pr-5
-        
-
+        md:px-5
     `,
 
     Lista_Resp:`
-        md:list-decimal
-        md:pl-2
 
     `,
 

@@ -64,3 +64,8 @@ Também fiz a resposividade para os seguinte compontes
 
 
 ===================================================================================
+14/12/26
+
+--
+16h18
+Comecei fazer a responsividade das páginas, fiz a da ingredientes(Body), e iniciei o ModoPreparo(Body) 
