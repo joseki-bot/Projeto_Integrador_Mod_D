@@ -1,5 +1,5 @@
 export const style = {
-    caixa:`
+  caixa: `
         flex
         flex-col
         items-center
@@ -10,7 +10,7 @@ export const style = {
         mt-3
     `,
 
-    CaixaTexto:`
+  CaixaTexto: `
         flex
         px-3
         py-2
@@ -25,19 +25,18 @@ export const style = {
         rounded-2xl
     `,
 
-    Lista: `
+  Lista: `
         list-decimal
         list-inside
         pl-6
     `,
 
-
-    /* === RESPONSIVIDADE === */
-    caixa_Resp:`
+  /* === RESPONSIVIDADE === */
+  caixa_Resp: `
         md:px-15
     `,
 
-    CaixaTexto_Resp:`
+  CaixaTexto_Resp: `
         md:text-[1.5rem]
         md:mt-4
         md:border-3
@@ -46,8 +45,6 @@ export const style = {
         md:px-5
     `,
 
-    Lista_Resp:`
-
+  Lista_Resp: `
     `,
-
 };

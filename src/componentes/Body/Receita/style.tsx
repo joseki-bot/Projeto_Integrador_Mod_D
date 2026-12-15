@@ -42,7 +42,6 @@ export const style = {
   `,
 
   image_Resp: `
-
   `,
 
   imagem_Resp: `

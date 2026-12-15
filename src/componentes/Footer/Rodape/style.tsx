@@ -3,7 +3,7 @@ export const style = {
     bg-[var(--Bg-Pe)] 
     text-[var(--Cor-Pe)] 
     p-8
-    mt-15
+    mt-30
   `,
 
   texto: `
@@ -16,7 +16,7 @@ export const style = {
   /*=== RESPONSIVIDADE === */
   pe_Resp: `
     md:p-11
-    md:mt-21
+    md:mt-30
   `,
 
   texto_Resp: `
