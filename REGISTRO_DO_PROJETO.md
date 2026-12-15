@@ -1,38 +1,38 @@
 =========================================
-=== REGISTRO INICIADO NO DIA 3/12/26 ===
+=== REGISTRO INICIADO NO DIA 3/12/26 ====
 =========================================
 
-    Estou fazendo esse regitro para anotar oque eu fiz no dia do projeto.
+    Estou fazendo este registro para anotar o que eu fiz no dia do projeto.
 
-Isso ajuda para me localizar noque eu já fiz e como era a minha ideia
+Isso ajuda a me localizar no que eu já fiz e em como era a minha ideia.
 
-Esse projeto já tem baste coisa, ele precisa de tudo oque o professor passou e tals, eu comecei a parte fráfia a um tempo, já tenho bem dizer tudo pronto, mas somente a parte do celular, ainda tenho que ajeita para table e monitor e fazer o light mode
+Esse projeto já tem bastante coisa, ele precisa de tudo o que o professor passou e tals. Eu comecei a parte gráfica há um tempo e já tenho, bem dizer, tudo pronto, mas somente a parte do celular. Ainda tenho que ajeitar para tablet e monitor e fazer o light mode.
 
-Oque eu comecei a fazer onde (02/12/26) foi a parte do banco de dados, está funcionando, os dados que eu decidir salvar são
+O que eu comecei a fazer ontem (02/12/26) foi a parte do banco de dados. Está funcionando. Os dados que eu decidi salvar são:
 
-nome_receita = alto explicativo
+nome_receita = autoexplicativo
 
-onde_foi_pega = Aqui é para dizer o formato que eu achei a receita, se foi em um Reels, Short, TicTok, Vídeo do YouTube, em um site ou etc..
+onde_foi_pega = aqui é para dizer o formato em que eu achei a receita, se foi em um Reels, Short, TikTok, vídeo do YouTube, em um site etc.
 
-nome_chef: isso é mais para caso vídeos, coloca o @ do cara que vez a receita
+nome_chef: isso é mais para o caso de vídeos, coloca o @ do cara que fez a receita
 
-descricao: isso é mais sobre minha experiencia de como foi fazer a receita, estrou com preguiça de refazer ela
+descricao: isso é mais sobre a minha experiência de como foi fazer a receita, estou com preguiça de refazê-la
 
-quantidade_ingredientes: isso aqui são para os tipos de ingredientes que a recieta leva, tipo Limão, farinha, ovo. Ia ser isso, mas ia fizarr muita coisa em um único item da lista, estão agora é mais para colocar a soma de cara item individual
+quantidade_ingredientes: isso aqui é para os tipos de ingredientes que a receita leva, tipo limão, farinha, ovo. Ia ser isso, mas ia ficar muita coisa em um único item da lista, então agora é mais para colocar a soma de cada item individual
 
-data_criacao = o dia que eu fiz a receita
+data_criacao = o dia em que eu fiz a receita
 
 --
-Para eu do futuro, tem que testar o banco, colocando dados e tals, e LEMBRA DE PEGAR O .ENV
+Para o meu eu do futuro: tem que testar o banco, colocando dados e tals, e LEMBRAR DE PEGAR O .ENV
 ===================================================================================
 
 ===================================================================================
 09/12/2026
-Voltei a fazer a parte vizual, terminei de colocar o modo de preparo para o bolo de laranja, agora iniciei um novo folder em /componentes/Body/Imagem, aqui vou colocar a imagem de como ficou a minha receita
+Voltei a fazer a parte visual, terminei de colocar o modo de preparo do bolo de laranja. Agora iniciei um novo folder em /componentes/Body/Imagem, aqui vou colocar a imagem de como ficou a minha receita.
 
 --
 19h50
-Fiz a parte que a foto da receita aparece no final do site, vou começar a fazer a responsividade do site, começei com o iPhone 16 Pro Max, agora vou usa para tablet o iPad Pro 13
+Fiz a parte em que a foto da receita aparece no final do site. Vou começar a fazer a responsividade do site. Comecei com o iPhone 16 Pro Max, agora vou usar para tablet o iPad Pro 13.
 ===================================================================================
 
 ===================================================================================
@@ -40,7 +40,7 @@ Fiz a parte que a foto da receita aparece no final do site, vou começar a fazer
 
 --
 14h38
-Ontem fiz a responsividade de umas coisas mas o commit não salvou o nome completo e eu esqueci de anotar aqui também, mas olhando o arquivo que eu mandei para o professor foi os seguintes:
+Ontem fiz a responsividade de umas coisas, mas o commit não salvou o nome completo e eu esqueci de anotar aqui também. Mas, olhando o arquivo que eu mandei para o professor, foram os seguintes:
 
 - Details (Body)
 - Receita (Body)
@@ -50,13 +50,13 @@ Ontem fiz a responsividade de umas coisas mas o commit não salvou o nome comple
 - R_404 (NotFound/Texto)
 - Paragrafo (NotFound/Texto)
 
-Vou finalizar os que falta e ir anotando
+Vou finalizar os que faltam e ir anotando.
 
 --
 15h55
-Fiz um novo arquivo no folder do padrao chamado texto.css, ele vai servir para aumente o tamanha dos texo usando o clamp, e aplicando esse tamanho no global
+Fiz um novo arquivo no folder do padrão chamado texto.css. Ele vai servir para aumentar o tamanho dos textos usando o clamp, aplicando esse tamanho no global.
 
-Também fiz a resposividade para os seguinte compontes
+Também fiz a responsividade dos seguintes componentes:
 
 - Imagem_Centro (NotFound/Texto)
 - # Botao (NotFound)
@@ -66,8 +66,12 @@ Também fiz a resposividade para os seguinte compontes
 
 --
 16h18
-Comecei fazer a responsividade das páginas, fiz a da ingredientes(Body), e iniciei o ModoPreparo(Body)
+Comecei a fazer a responsividade das páginas, fiz a de ingredientes (Body) e iniciei o ModoPreparo (Body).
 
 --
 21h03
-Finalizei a responsividade do ModoPreparo para Tablet
+Finalizei a responsividade do ModoPreparo para tablet.
+
+--
+21h45
+Fiz a responsividade dos títulos, e agora vou iniciar a reorganização dos folders.
