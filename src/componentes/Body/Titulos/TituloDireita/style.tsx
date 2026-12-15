@@ -1,5 +1,5 @@
 export const style = {
-    caixa:`
+  caixa: `
         flex
         flex-col
         items-end
@@ -10,7 +10,7 @@ export const style = {
         mt-4
     `,
 
-  Titulo:`
+  Titulo: `
     flex
     w-full
     items-center
@@ -19,7 +19,7 @@ export const style = {
     font-bold
   `,
 
-  T:`
+  T: `
     bg-[var(--Cor-Lilas-2)]
     text-[var(--Cor-Roxo-Claro)]
     text-right
@@ -30,7 +30,20 @@ export const style = {
 
     px-2
     py-1
-
   `,
-    
+
+  /* === RESPONSIVIDADE === */
+  caixa_Resp: `
+    md:pr-7
+  `,
+
+  Titulo_Resp: `
+  `,
+
+  T_Resp: `
+    md:text-[2rem]
+    md:px-3
+    md:py-2
+    md:border-3
+  `,
 };
