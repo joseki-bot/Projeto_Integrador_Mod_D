@@ -15,7 +15,7 @@ export const style = {
     w-full
     items-center
     justify-end
-    text-2xl
+    Fonte
     font-bold
   `,
 
@@ -44,7 +44,7 @@ export const style = {
   `,
 
   T_Resp: `
-    md:text-[2rem]
+    md:text-[length:var(--Fonte-Titulo-Secao)]
     md:px-3
     md:py-2
     md:border-3

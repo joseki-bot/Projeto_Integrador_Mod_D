@@ -6,12 +6,12 @@ export const style = {
     w-full
     font-bold
     mt-10
-    text-4xl
+    text-[length:var(--Fonte-Titulo-Grande)]
     text-[var(--Cor-Fonte)]
 `,
 
   /*=== RESPONSIVIDADE === */
   A_Resp: `
-    md:text-6xl
+    md:text-[length:var(--Fonte-Titulo-Grande)]
   `,
 };

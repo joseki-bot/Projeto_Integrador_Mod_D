@@ -45,6 +45,5 @@ export const style = {
 
     xl:px-2
     xl:py-1
-    xl:text-[1rem]
   `,
 };

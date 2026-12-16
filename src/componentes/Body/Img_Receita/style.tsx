@@ -34,7 +34,7 @@ export const style = {
     md:mt-20
     
     xl:mt-30
-    xl:px-100
+    xl:px-130
   `,
 
   imagem_Resp: `

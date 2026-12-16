@@ -15,7 +15,7 @@ export const style = {
     w-full
     items-center
     justify-center
-    text-3xl
+    text-[length:var(--Fonte-Titulo-Centro)]
     font-bold
   `,
 
@@ -38,7 +38,7 @@ export const style = {
     `,
 
   T_Resp: `
-    md:text-[1.8rem]
+    md:text-[length:var(--Fonte-Titulo-Centro)]
     md:px-5
     md:py-3
     md:border-6

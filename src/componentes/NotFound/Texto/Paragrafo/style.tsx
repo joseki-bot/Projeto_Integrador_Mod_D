@@ -1,28 +1,28 @@
 export const style = {
   caixa: `
-        flex
-        items-center
-        justify-center
-        w-full
-        pl-7
-        pr-7
-        mt-5
-    `,
+    flex
+    items-center
+    justify-center
+    w-full
+    pl-7
+    pr-7
+    mt-5
+  `,
 
   t: `
-        text-[var(--Cor-Fonte)]
-        text-2xl
-        text-center
-        break-words
-    `,
+    text-[var(--Cor-Fonte)]
+    text-[length:var(--Fonte-Titulo-Secao)]
+    text-center
+    break-words
+  `,
 
   /*=== RESPONSIVIDADE === */
   caixa_Resp: `
-        md:mt-7
-        md:px-12
-    `,
+    md:mt-7
+    md:px-12
+  `,
 
   t_Resp: `
-        md:text-[2rem]
-    `,
+    md:text-[length:var(--Fonte-Titulo-Secao)]
+  `,
 };

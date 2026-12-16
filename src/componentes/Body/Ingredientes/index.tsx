@@ -3,6 +3,7 @@ import { style } from "./style";
 type Ingrediente = {
     titulo: string;
     largo?: boolean;
+    centralizado?: boolean;
     ingredientes: (string | Subdivisao)[];
 };
 
@@ -26,9 +27,20 @@ export default function Ingredientes({ Partes }: Props) {
 
                 <div className={`${style.AreaIngredientes} ${style.AreaIngredientes_Resp}`}>
                     {Partes.map((parte, index) => (
-                        <div key={index} className={`
-                            ${style.Ingrediente} ${style.Ingrediente_Resp} ${ parte.largo ? style.IngredienteLargo : "" }`
-                        } >
+
+                        <div
+                            key={index}
+                            className={`
+                                ${style.Ingrediente}
+                                ${style.Ingrediente_Resp}
+
+                                ${parte.largo ? style.IngredienteLargo : ""}
+                                ${parte.largo ? style.IngredienteLargo_Resp : ""}
+
+                                ${parte.centralizado ? style.IngredienteCentralizado : ""}
+                                ${parte.centralizado ? style.IngredienteCentralizado_Resp : ""}
+                            `}
+                        >
 
                             <h2 className={`${style.Ti_Ingrediente} ${style.Ti_Ingrediente_Resp}`}>
                                 {parte.titulo}

@@ -39,6 +39,6 @@ export const style = {
 
     texto_Resp:`
         md:gap-3
-        md:text-[1.2rem]
+        md:text-[length:var(--Fonte-Botao)]
     `,
 };

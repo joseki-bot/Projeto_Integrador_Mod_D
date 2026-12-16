@@ -76,6 +76,12 @@ subtitulo:`
   pt-2
 `,
 
+IngredienteCentralizado: `
+  col-span-2
+  w-1/2
+  justify-self-center
+
+`,
 
 /* === RESPONSIVIDADE === */
 
@@ -107,6 +113,7 @@ subtitulo:`
     xl:col-span-3
     xl:w-2/3
     xl:justify-self-center
+    
 `,
 
   Ti_Ingrediente_Resp:`
@@ -116,16 +123,21 @@ subtitulo:`
   `,
 
   Lista_Resp:`
-    md:text-[length:var(--Fonte-Ingrediente)]
+    md:text-[length:var(--Fonte-Lista)]
     md:space-y-5
     md:leading-7
   `,
 
   subtitulo_Resp:`
     md:text-[length:var(--Fonte-Media)]
-
     md:mb-1
+
+    xl:text-[length:var(--Fonte_Subtitulo)]
   `,
 
+  IngredienteCentralizado_Resp: `
+    xl:col-span-1
+    xl:w-full
+  `,
 
 };

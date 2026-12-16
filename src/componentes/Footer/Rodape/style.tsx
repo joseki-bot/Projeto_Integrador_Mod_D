@@ -29,6 +29,5 @@ export const style = {
   `,
 
   texto_Resp: `
-    xl:[&_h3]:text-[1rem]
   `,
 };

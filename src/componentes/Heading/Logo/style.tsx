@@ -18,7 +18,7 @@ export const style = {
 
   texto: `
     font-bold 
-    text-xl
+    text-[length:var(--Fonte-Logo)]s
   `,
 
 
@@ -37,8 +37,8 @@ export const style = {
   `,
 
   texto_Resp: `
-    md:text-3xl
+    md:text-[length:var(--Fonte-Logo)]
 
-    xl:text-[1.5rem]
+    xl:leading-9
   `,
 };
