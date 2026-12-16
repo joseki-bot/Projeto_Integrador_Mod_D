@@ -22,7 +22,7 @@ export const style = {
     justify-center
     font-bold
     text-[var(--Cor-Fonte)]
-    text-3xl
+    text-[length:var(--Fonte-Titulo-Centro)]
     p-[0.6rem]
     cursor-pointer
   `,
@@ -53,10 +53,8 @@ export const style = {
   `,
 
   su_Resp: `
-    md:text-4xl
+    md:text-[length:var(--Fonte-Titulo-Centro)]
     md:py-4
-
-    xl:text-[2rem]
   `,
 
   Conteudo_Resp: `

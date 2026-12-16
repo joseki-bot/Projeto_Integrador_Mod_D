@@ -1,35 +1,34 @@
-
-/* =================================
-   PADRÃO DE TAMANHOS DE FONTES
-================================= */
+/* =========================================
+      TAMANHO DAS FONTES
+========================================= */
 
 :root {
-  /* Textos gerais */
-  --Fonte-Pequena: clamp(0.875rem, 1.2vw, 1rem);
-  --Fonte-Padrao: clamp(1rem, 1.5vw, 1.125rem);
-  --Fonte-Media: clamp(1.125rem, 1.6vw, 1.375rem);
+  /* Textos de apoio e leitura */
+  --Fonte-Micro: clamp(0.75rem, 0.85vw, 0.875rem);
+  --Fonte-Pequena: clamp(0.875rem, 1vw, 1rem);
+  --Fonte-Padrao: clamp(1rem, 1.15vw, 1.125rem);
+  --Fonte-Media: clamp(1.125rem, 1.5vw, 1.375rem);
 
+  /* Títulos semânticos */
+  --Fonte-H1: clamp(1.875rem, 3.2vw, 2.5rem);
+  --Fonte-H2: clamp(1.5rem, 2.5vw, 2rem);
+  --Fonte-H3: clamp(1.25rem, 1.9vw, 1.5rem);
+  --Fonte-H4: clamp(1.125rem, 1.5vw, 1.25rem);
+  --Fonte-H5: clamp(1rem, 1.2vw, 1.125rem);
+  --Fonte-H6: clamp(0.875rem, 1vw, 1rem);
 
-  /* Hs */
-  --Fonte-H1: clamp(1.875rem, 3.5vw, 2.5rem);
-  --Fonte-H2: clamp(1.5rem, 2.8vw, 2rem);
-  --Fonte-H3: clamp(1.25rem, 2.2vw, 1.5rem);
-  --Fonte-H4: clamp(1.125rem, 1.8vw, 1.25rem);
-  --Fonte-H5: clamp(1rem, 1.5vw, 1.125rem);
-  --Fonte-H6: clamp(0.875rem, 1.2vw, 1rem);
-
-
-  /* específicos */
-  --Fonte-Ingrediente: clamp(1.25rem, 1.8vw, 1.5rem);
-
-  --Fonte-Preparo: clamp(1.1rem, 1.8vw, 1.3rem);
-  --Fonte-Botao: clamp(1rem, 1.6vw, 1.2rem);
-  --Fonte-Logo: clamp(1.25rem, 2.5vw, 1.875rem);
-
+  /* Componentes */
+  --Fonte-Ingrediente: clamp(1.125rem, 1.7vw, 1.5rem);
+  --Fonte-Preparo: clamp(1.125rem, 1.7vw, 1.5rem);
+  --Fonte-Subtitulo: clamp(1.25rem, 1.9vw, 1.5rem);
+  --Fonte-Titulo-Secao: clamp(1.5rem, 2.6vw, 2rem);
+  --Fonte-Titulo-Centro: clamp(1.625rem, 2.8vw, 2.25rem);
+  --Fonte-Logo: clamp(1.25rem, 2.4vw, 1.875rem);
+  --Fonte-Navegacao: clamp(0.95rem, 1.15vw, 1.125rem);
+  --Fonte-Botao: clamp(1rem, 1.25vw, 1.2rem);
+  --Fonte-Rodape: clamp(0.8rem, 1vw, 1rem);
 
   /* Destaques */
-  --Fonte-Titulo: clamp(1.5rem, 3vw, 2.5rem);
-  --Fonte-Titulo-Media: clamp(1.875rem, 3.5vw, 2.25rem);
-  --Fonte-Titulo-Grande: clamp(2.25rem, 5vw, 3.75rem);
-  --Fonte-Titulo-Especial: clamp(1.875rem, 4.5vw, 4rem);
+  --Fonte-Titulo-Grande: clamp(2.25rem, 4.5vw, 3.75rem);
+  --Fonte-Titulo-Especial: clamp(1.875rem, 4.2vw, 4rem);
 }

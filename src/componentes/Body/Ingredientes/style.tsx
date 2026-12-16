@@ -13,7 +13,7 @@ export const style = {
     w-full
     items-center
     justify-center
-    text-3xl
+    text-[length:var(--Fonte-Titulo-Centro)]
     font-bold
   `,
 
@@ -45,7 +45,7 @@ Ingrediente: `
   rounded-3xl
   px-4
   py-3
-  text-[1.1rem]
+  text-[length:var(--Fonte-Ingrediente)]
 `,
 
 IngredienteLargo: `
@@ -59,7 +59,7 @@ Ti_Ingrediente: `
   justify-center  
 
   font-bold
-  text-2xl
+  text-[length:var(--Fonte-Titulo-Secao)]
 `,
 
 Lista: `
@@ -67,7 +67,7 @@ Lista: `
   list-disc
   pl-5
   space-y-2
-  text-[20px]
+  text-[length:var(--Fonte-Ingrediente)]
   leading-7
 `,
 
@@ -88,7 +88,7 @@ subtitulo:`
   `,
 
   T_Resp:`
-    md:text-[length:var(--Fonte-Titulo-Media)]
+    md:text-[length:var(--Fonte-Titulo-Centro)]
     md:border-5
   `,
 
@@ -103,16 +103,14 @@ subtitulo:`
     md:border-4
   `,
 
-  IngredienteLargo: `
-    xl:col-span-2
-    xl:w-full
+  IngredienteLargo_Resp: `
     xl:col-span-3
     xl:w-2/3
     xl:justify-self-center
 `,
 
   Ti_Ingrediente_Resp:`
-    md:text-[length:var(--Fonte-Titulo)]
+    md:text-[length:var(--Fonte-Titulo-Secao)]
 
     xl:text-[2.2rem]
   `,
@@ -125,6 +123,7 @@ subtitulo:`
 
   subtitulo_Resp:`
     md:text-[length:var(--Fonte-Media)]
+
     md:mb-1
   `,
 

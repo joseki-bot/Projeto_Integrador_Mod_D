@@ -1,13 +1,13 @@
 export const style = {
   caixa: `
-        flex
-        flex-col
-        items-center
-        justify-center
-        w-full
+    flex
+    flex-col
+    items-center
+    justify-center
+    w-full
 
-        px-3
-        mt-3
+    px-3
+    mt-3
     `,
 
   CaixaTexto: `
@@ -16,7 +16,7 @@ export const style = {
     px-3
     py-2
     mb-3
-    text-[1.3rem]
+    text-[length:var(--Fonte-Preparo)]
 
     bg-[var(--Cor-Ciano-2)]
     text-[var(--Cor-Fonte)]
@@ -26,17 +26,26 @@ export const style = {
     rounded-2xl
   `,
 
+  Numero: `
+    flex
+    shrink-0
+    items-center
+    justify-center
+    font-bold
+  `,
+
   Lista: `
-        list-decimal
-        list-inside
-        pl-6
-    `,
+    list-decimal
+    list-inside
+    pl-6
+  `,
 
   /* === RESPONSIVIDADE === */
   caixa_Resp: `
     md:px-15
 
-    xl:w-full
+    xl:px-60
+
   `,
 
   CaixaTexto_Resp: `
@@ -48,10 +57,12 @@ export const style = {
     md:px-5
 
     xl:mb-7
+    xl:p-5
   `,
 
   Lista_Resp: `
     md:w-full
+
 
   `,
 };

@@ -1,23 +1,26 @@
 import { style } from "./style";
 
 type ModoPreparoProps = {
-    Texto: string[];
+  Texto: string[];
 };
 
 export function ModoPreparo({ Texto }: ModoPreparoProps) {
-    return (
-        <div className={`${style.caixa} ${style.caixa_Resp}`}>
-            <ol>
-                {Texto.map((passo, i) => (
-                    <div className={`${style.CaixaTexto} ${style.CaixaTexto_Resp}`}>
+  return (
+    <div className={`${style.caixa} ${style.caixa_Resp}`}>
 
-                        <li key={i} className={`${style.Lista} ${style.Lista_Resp}`}>
-                            {passo}
-                        </li>
-                        
-                    </div>
-                ))}
-            </ol>
-        </div>
-    );
+      <ol className={`${style.Lista} ${style.Lista_Resp}`}>
+
+        {Texto.map((passo, i) => (
+          <li key={i} className={`${style.CaixaTexto} ${style.CaixaTexto_Resp}`}>
+
+            <span className={style.Numero}>{i + 1}.</span>
+            <span>{passo}</span>
+            
+          </li>
+        ))}
+
+      </ol>
+
+    </div>
+  );
 }

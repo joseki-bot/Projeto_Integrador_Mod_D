@@ -32,6 +32,9 @@ export const style = {
   caixa_Resp: `
     md:px-15
     md:mt-20
+    
+    xl:mt-30
+    xl:px-100
   `,
 
   imagem_Resp: `

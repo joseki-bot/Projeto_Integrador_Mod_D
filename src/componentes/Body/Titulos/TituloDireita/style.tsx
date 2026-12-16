@@ -35,6 +35,9 @@ export const style = {
   /* === RESPONSIVIDADE === */
   caixa_Resp: `
     md:pr-7
+
+    xl:pr-60
+    xl:mt-10
   `,
 
   Titulo_Resp: `

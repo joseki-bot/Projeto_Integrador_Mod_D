@@ -92,4 +92,8 @@ Terminei de fazer a responsividade para tablet vou iniciar a dos monitores
 --
 19h25
 Fiz a responsividade para monitor do Folder do Heading
+
+--
+21h25
+Terminei a responsividade, agora vou mexer no texto, vou colocar todo o tamanho dos texto que eu usei em um clamp
 ===================================================================================
