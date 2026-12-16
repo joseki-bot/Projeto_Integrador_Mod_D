@@ -107,3 +107,8 @@ Terminei a responsividade, agora vou mexer no texto, vou colocar todo o tamanho 
 Troquei os rem do text para clamp nos Folders
 Details, Ingredientes e iniceio o ModoPreparo
 
+--
+16h25
+Terminei de fazer a substituição dos rem para clamps de todos os componetes, ainda tem uns rem perdidos
+Vou começar fazer o back-end
+
