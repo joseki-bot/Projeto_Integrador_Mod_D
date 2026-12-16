@@ -27,6 +27,7 @@
   --Fonte-Navegacao: clamp(0.95rem, 1.15vw, 1.125rem);
   --Fonte-Botao: clamp(1rem, 1.25vw, 1.2rem);
   --Fonte-Rodape: clamp(0.8rem, 1vw, 1rem);
+  --Fonte-Numero: clamp(1.8vh, 2.3vh, 2.8vh);
 
   /* Destaques */
   --Fonte-Titulo-Grande: clamp(2.25rem, 4.5vw, 3.75rem);

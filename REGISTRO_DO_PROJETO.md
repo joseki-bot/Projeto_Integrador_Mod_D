@@ -97,3 +97,13 @@ Fiz a responsividade para monitor do Folder do Heading
 21h25
 Terminei a responsividade, agora vou mexer no texto, vou colocar todo o tamanho dos texto que eu usei em um clamp
 ===================================================================================
+
+
+===================================================================================
+16/12/26
+
+--
+14h26
+Troquei os rem do text para clamp nos Folders
+Details, Ingredientes e iniceio o ModoPreparo
+

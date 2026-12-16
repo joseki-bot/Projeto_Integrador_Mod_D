@@ -13,7 +13,7 @@ export function ModoPreparo({ Texto }: ModoPreparoProps) {
         {Texto.map((passo, i) => (
           <li key={i} className={`${style.CaixaTexto} ${style.CaixaTexto_Resp}`}>
 
-            <span className={style.Numero}>{i + 1}.</span>
+            <span className={`${style.Numero} ${style.Numero_Resp}`}>{i + 1}.</span>
             <span>{passo}</span>
             
           </li>

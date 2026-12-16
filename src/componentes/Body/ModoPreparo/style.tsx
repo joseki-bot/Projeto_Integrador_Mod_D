@@ -32,12 +32,12 @@ export const style = {
     items-center
     justify-center
     font-bold
+    mr-3
   `,
 
   Lista: `
     list-decimal
     list-inside
-    pl-6
   `,
 
   /* === RESPONSIVIDADE === */
@@ -49,12 +49,13 @@ export const style = {
   `,
 
   CaixaTexto_Resp: `
-    md:text-[1.5rem]
     md:mt-4
     md:border-3
     md:leading-7
     md:py-3
     md:px-5
+    md:text-[2vh]
+
 
     xl:mb-7
     xl:p-5
@@ -62,7 +63,10 @@ export const style = {
 
   Lista_Resp: `
     md:w-full
+  `,
 
-
+  Numero_Resp:`
+    md:mr-5
+    md:text-[length:var(--Fonte-Numero)]
   `,
 };
