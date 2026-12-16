@@ -13,11 +13,19 @@ class Receitas extends Model {
           allowNull: false,
         },
         nome_chef: DataTypes.STRING,
+
         descricao: DataTypes.TEXT,
+        
         quantidade_ingredientes: {
           type: DataTypes.INTEGER,
           allowNull: false,
         },
+
+        dados_receita: {
+          type: DataTypes.TEXT,
+          allowNull: false,
+        },
+
         data_criacao: {
           type: DataTypes.DATEONLY,
           allowNull: false,

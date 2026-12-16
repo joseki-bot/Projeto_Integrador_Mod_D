@@ -112,3 +112,41 @@ Details, Ingredientes e iniceio o ModoPreparo
 Terminei de fazer a substituição dos rem para clamps de todos os componetes, ainda tem uns rem perdidos
 Vou começar fazer o back-end
 
+--
+20h00
+Adicionei um novo item na tabela da receita(Back/apps/models), chamada Dados_receita, ela vai ser usada para colocar os ingredietes, modo de preparo em uma estrutura do json
+Ex
+{
+  "partes": [
+    {
+      "nome": "Massa",
+      "ingredientes": [
+        {
+          "nome": "Ovos",
+          "quantidade": 3,
+          "unidade": "unidades"
+        },
+      ]
+    },
+    {
+      "nome": "Geleia",
+      "ingredientes": [
+        {
+          "nome": "Laranjas",
+          "quantidade": 4,
+          "unidade": "unidades"
+        }
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "ordem": 1,
+      "descricao": "Preaqueça o forno a 180 °C."
+    },
+    {
+      "ordem": 2,
+      "descricao": "Bata os ovos, o óleo e a laranja."
+    }
+  ]
+}
