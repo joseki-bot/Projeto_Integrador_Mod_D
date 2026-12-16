@@ -25,7 +25,6 @@ export function Laranja_Ingredientes() {
 
     {
       titulo: "Caldo",
-      largo: true,
       ingredientes: [
         "300 ml de água",
         "2 colheres de sopa de açúcar",

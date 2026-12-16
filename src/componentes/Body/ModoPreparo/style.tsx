@@ -11,19 +11,20 @@ export const style = {
     `,
 
   CaixaTexto: `
-        flex
-        px-3
-        py-2
-        mb-3
-        text-[1.3rem]
+    flex
+    w-full
+    px-3
+    py-2
+    mb-3
+    text-[1.3rem]
 
-        bg-[var(--Cor-Ciano-2)]
-        text-[var(--Cor-Fonte)]
+    bg-[var(--Cor-Ciano-2)]
+    text-[var(--Cor-Fonte)]
 
-        border-2
-        border-[var(--Cor-Fonte)]
-        rounded-2xl
-    `,
+    border-2
+    border-[var(--Cor-Fonte)]
+    rounded-2xl
+  `,
 
   Lista: `
         list-decimal
@@ -33,18 +34,24 @@ export const style = {
 
   /* === RESPONSIVIDADE === */
   caixa_Resp: `
-        md:px-15
-    `,
+    md:px-15
+
+    xl:w-full
+  `,
 
   CaixaTexto_Resp: `
-        md:text-[1.5rem]
-        md:mt-4
-        md:border-3
-        md:leading-7
-        md:py-3
-        md:px-5
-    `,
+    md:text-[1.5rem]
+    md:mt-4
+    md:border-3
+    md:leading-7
+    md:py-3
+    md:px-5
+
+    xl:mb-7
+  `,
 
   Lista_Resp: `
-    `,
+    md:w-full
+
+  `,
 };

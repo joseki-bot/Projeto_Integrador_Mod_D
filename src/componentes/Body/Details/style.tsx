@@ -43,6 +43,8 @@ export const style = {
   Deta_Resp: `
     md:px-10
     md:mt-15
+
+    xl:px-50
   `,
 
   D2_Resp: `
@@ -53,11 +55,16 @@ export const style = {
   su_Resp: `
     md:text-4xl
     md:py-4
+
+    xl:text-[2rem]
   `,
 
   Conteudo_Resp: `
     md:grid-cols-3
     md:gap-6
     md:p-5
+
+    xl:grid-cols-5
+    xl:gap-10
   `,
 };

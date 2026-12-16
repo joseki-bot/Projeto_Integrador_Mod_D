@@ -21,16 +21,24 @@ export const style = {
     text-xl
   `,
 
+
   /*=== RESPONSIVIDADE === */
   logo_Resp: `
     md:gap-10
     md:p-6
+
+    xl:p-9
+    xl:gap-7
   `,
 
   imagem_Resp: `
+    xl:w-15
+    xl:h-15
   `,
 
   texto_Resp: `
     md:text-3xl
+
+    xl:text-[1.5rem]
   `,
 };

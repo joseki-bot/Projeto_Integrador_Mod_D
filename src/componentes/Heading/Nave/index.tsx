@@ -6,6 +6,7 @@ export function Nave() {
     <div className={`${style.nave} ${style.nave_Resp}`}>
       <nav>
         <div className={`${style.links} ${style.links_Resp}`}>
+          
           <Link className={`${style.link} ${style.link_Resp}`} to="/">
             Inicio
           </Link>
@@ -17,6 +18,7 @@ export function Nave() {
           <Link className={`${style.link} ${style.link_Resp}`} to="/uteis">
             Úteis
           </Link>
+
         </div>
       </nav>
     </div>

@@ -11,11 +11,12 @@ export function Logo() {
         />
       </div>
 
-      <div className={`${style.texto} ${style.texto_Resp}`}>
-        <h1>
+      <div>
+        <h1 className={`${style.texto} ${style.texto_Resp}`}>
           DIÁRIO DE <br /> RECEITAS
         </h1>
       </div>
+      
     </div>
   );
 }

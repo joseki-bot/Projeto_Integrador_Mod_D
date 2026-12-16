@@ -42,5 +42,9 @@ export const style = {
   link_Resp: `
     md:px-4
     md:py-2
+
+    xl:px-2
+    xl:py-1
+    xl:text-[1rem]
   `,
 };

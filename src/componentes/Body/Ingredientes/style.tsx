@@ -80,6 +80,8 @@ subtitulo:`
 /* === RESPONSIVIDADE === */
 
   caixa_Resp:`
+    xl:gap-10
+    xl:px-60
   `,
 
   Titulo_Resp:`
@@ -92,14 +94,27 @@ subtitulo:`
 
   AreaIngredientes_Resp:`
     md:mx-15
+
+    xl:gap-10
+    xl:grid-cols-3
   `,
 
   Ingrediente_Resp:`
     md:border-4
   `,
 
+  IngredienteLargo: `
+    xl:col-span-2
+    xl:w-full
+    xl:col-span-3
+    xl:w-2/3
+    xl:justify-self-center
+`,
+
   Ti_Ingrediente_Resp:`
     md:text-[length:var(--Fonte-Titulo)]
+
+    xl:text-[2.2rem]
   `,
 
   Lista_Resp:`

@@ -30,9 +30,12 @@ export const style = {
 
   /* === RESPONSIVIDADE === */
   caixa_Resp: `
+    md:px-15
+    md:mt-20
   `,
 
   imagem_Resp: `
+    md:border-4
   `,
 
   img_Resp: `

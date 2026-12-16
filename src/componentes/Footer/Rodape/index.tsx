@@ -7,7 +7,7 @@ export function Rodape() {
       <footer>
         <div className={`${style.texto} ${style.texto_Resp}`}>
           <h3>TODOS OS DIREITOS RESERVADOS</h3>
-          <h3>
+          <h3 className={style.T}>
             José <Copyright />
           </h3>
         </div>

@@ -11,7 +11,7 @@ export function ModoPreparo({ Texto }: ModoPreparoProps) {
                 {Texto.map((passo, i) => (
                     <div className={`${style.CaixaTexto} ${style.CaixaTexto_Resp}`}>
 
-                        <li key={i} className={`{style.Lista} ${style.Lista_Resp}`}>
+                        <li key={i} className={`${style.Lista} ${style.Lista_Resp}`}>
                             {passo}
                         </li>
                         

@@ -26,6 +26,7 @@ data_criacao = o dia em que eu fiz a receita
 Para o meu eu do futuro: tem que testar o banco, colocando dados e tals, e LEMBRAR DE PEGAR O .ENV
 ===================================================================================
 
+
 ===================================================================================
 09/12/2026
 Voltei a fazer a parte visual, terminei de colocar o modo de preparo do bolo de laranja. Agora iniciei um novo folder em /componentes/Body/Imagem, aqui vou colocar a imagem de como ficou a minha receita.
@@ -34,6 +35,7 @@ Voltei a fazer a parte visual, terminei de colocar o modo de preparo do bolo de 
 19h50
 Fiz a parte em que a foto da receita aparece no final do site. Vou começar a fazer a responsividade do site. Comecei com o iPhone 16 Pro Max, agora vou usar para tablet o iPad Pro 13.
 ===================================================================================
+
 
 ===================================================================================
 10/12/26
@@ -60,6 +62,8 @@ Também fiz a responsividade dos seguintes componentes:
 
 - Imagem_Centro (NotFound/Texto)
 - # Botao (NotFound)
+===================================================================================
+
 
 ===================================================================================
 14/12/26
@@ -75,3 +79,17 @@ Finalizei a responsividade do ModoPreparo para tablet.
 --
 21h45
 Fiz a responsividade dos títulos, e agora vou iniciar a reorganização dos folders.
+===================================================================================
+
+
+===================================================================================
+15/12/26
+
+--
+19h00
+Terminei de fazer a responsividade para tablet vou iniciar a dos monitores
+
+--
+19h25
+Fiz a responsividade para monitor do Folder do Heading
+===================================================================================
