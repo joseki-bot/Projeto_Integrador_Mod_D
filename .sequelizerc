@@ -1,7 +1,7 @@
 const { resolve } = require("path");
 
 module.exports = {
-  config: resolve(__dirname, "BancoDados", "configs", "db.js"),
-  "models-path": resolve(__dirname, "BancoDados", "apps", "models"),
-  "migrations-path": resolve(__dirname, "BancoDados", "database", "migrations"),
+  config: resolve(__dirname, "Back", "configs", "db.js"),
+  "models-path": resolve(__dirname, "Back", "apps", "models"),
+  "migrations-path": resolve(__dirname, "Back", "database", "migrations"),
 };
