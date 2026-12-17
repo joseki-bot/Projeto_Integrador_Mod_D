@@ -159,4 +159,8 @@ Ex
 --
 19h15
 Crei o banco de dados pelo docker e já conseguir colocar a tabela lá, vou colocar umas coisa para preencher a tabela
+
+--
+Crei os folder Adm/Cadastrar(componetes/Body) e Adm(paginas). Eles vão se a parte vizual onde vai ser cadastrada a receita
+Ela vai pegar a receita e colocar em um .json, e nela eu mando para o banco de dados
 ===================================================================================
