@@ -19,6 +19,10 @@ export function Nave() {
             Úteis
           </Link>
 
+          <Link className={`${style.link} ${style.link_Resp}`} to="/adicionar">
+              Adicionar
+          </Link>
+
         </div>
       </nav>
     </div>

@@ -13,6 +13,8 @@ export function MainRouter() {
           <Route path="/" element={<Inicio />} />
           <Route path="*" element={<NotFound />} />
 
+           {/* <Route path="/receitas/adm/adicionar" element={<Add />} */} 
+
           <Route path="/receitas/bolos/laranja" element={<Laranja />} />
         </Route>
       </Routes>
