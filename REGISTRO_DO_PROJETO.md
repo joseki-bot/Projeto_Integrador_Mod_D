@@ -150,3 +150,12 @@ Ex
     }
   ]
 }
+===================================================================================
+
+
+===================================================================================
+17/12/26
+
+--
+19h15
+Crei o banco de dados pelo docker e já conseguir colocar a tabela lá, vou colocar umas coisa para preencher a tabela
