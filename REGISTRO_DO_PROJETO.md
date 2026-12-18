@@ -168,4 +168,17 @@ Ela vai pegar a receita e colocar em um .json, e nela eu mando para o banco de d
 --
 20h57
 Dentro do index(componentes/Body/Adm/cadastrar) eu coloquei os input, vão receber o nome da receira, partes, ingredientes, origen, chef data da criação e outras coisa
+
+--
+21h30
+A lógica do formulário foi separada do arquivo index.tsx utilizando um  chamado CadastroReceita.ts.
+- useState: cria e controla os estados do formulário, armazenando o nome da receita e as partes cadastradas.
+- nomeReceita: guarda o nome da receita digitado pelo usuário.
+- partes: armazena uma lista com as partes da receita, como Massa, Calda e Recheio.
+- adicionarParte(): adiciona uma nova área de preenchimento ao formulário.
+- atualizarParte(): atualiza o nome ou os ingredientes de uma parte específica.
+- map(): percorre a lista de partes e gera os campos correspondentes na tela.
+- id: identifica cada parte individualmente, permitindo atualizar a parte correta e utilizar a propriedade key no React.
+- index.tsx: fica responsável pela estrutura visual do formulário e pelos campos de entrada.
+- useCadastroReceita.ts: concentra a lógica e o gerenciamento dos dados do formulário.
 ===================================================================================

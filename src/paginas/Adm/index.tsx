@@ -1,9 +1,9 @@
-import { Cadstrar } from "../../componentes/Body/Adm/Cadastrar";
+import { Cadastrar } from "../../componentes/Body/Adm/Cadastrar";
 
 export default function Add() {
   return (
     <>
-        <Cadstrar />
+        <Cadastrar />
     </>
   );
 }
