@@ -26,7 +26,6 @@ data_criacao = o dia em que eu fiz a receita
 Para o meu eu do futuro: tem que testar o banco, colocando dados e tals, e LEMBRAR DE PEGAR O .ENV
 ===================================================================================
 
-
 ===================================================================================
 09/12/2026
 Voltei a fazer a parte visual, terminei de colocar o modo de preparo do bolo de laranja. Agora iniciei um novo folder em /componentes/Body/Imagem, aqui vou colocar a imagem de como ficou a minha receita.
@@ -35,7 +34,6 @@ Voltei a fazer a parte visual, terminei de colocar o modo de preparo do bolo de 
 19h50
 Fiz a parte em que a foto da receita aparece no final do site. Vou começar a fazer a responsividade do site. Comecei com o iPhone 16 Pro Max, agora vou usar para tablet o iPad Pro 13.
 ===================================================================================
-
 
 ===================================================================================
 10/12/26
@@ -62,8 +60,7 @@ Também fiz a responsividade dos seguintes componentes:
 
 - Imagem_Centro (NotFound/Texto)
 - # Botao (NotFound)
-===================================================================================
-
+  ===================================================================================
 
 ===================================================================================
 14/12/26
@@ -81,7 +78,6 @@ Finalizei a responsividade do ModoPreparo para tablet.
 Fiz a responsividade dos títulos, e agora vou iniciar a reorganização dos folders.
 ===================================================================================
 
-
 ===================================================================================
 15/12/26
 
@@ -97,7 +93,6 @@ Fiz a responsividade para monitor do Folder do Heading
 21h25
 Terminei a responsividade, agora vou mexer no texto, vou colocar todo o tamanho dos texto que eu usei em um clamp
 ===================================================================================
-
 
 ===================================================================================
 16/12/26
@@ -117,41 +112,40 @@ Vou começar fazer o back-end
 Adicionei um novo item na tabela da receita(Back/apps/models), chamada Dados_receita, ela vai ser usada para colocar os ingredietes, modo de preparo em uma estrutura do json
 Ex
 {
-  "partes": [
-    {
-      "nome": "Massa",
-      "ingredientes": [
-        {
-          "nome": "Ovos",
-          "quantidade": 3,
-          "unidade": "unidades"
-        },
-      ]
-    },
-    {
-      "nome": "Geleia",
-      "ingredientes": [
-        {
-          "nome": "Laranjas",
-          "quantidade": 4,
-          "unidade": "unidades"
-        }
-      ]
-    }
-  ],
-  "modo_preparo": [
-    {
-      "ordem": 1,
-      "descricao": "Preaqueça o forno a 180 °C."
-    },
-    {
-      "ordem": 2,
-      "descricao": "Bata os ovos, o óleo e a laranja."
-    }
-  ]
+"partes": [
+{
+"nome": "Massa",
+"ingredientes": [
+{
+"nome": "Ovos",
+"quantidade": 3,
+"unidade": "unidades"
+},
+]
+},
+{
+"nome": "Geleia",
+"ingredientes": [
+{
+"nome": "Laranjas",
+"quantidade": 4,
+"unidade": "unidades"
+}
+]
+}
+],
+"modo_preparo": [
+{
+"ordem": 1,
+"descricao": "Preaqueça o forno a 180 °C."
+},
+{
+"ordem": 2,
+"descricao": "Bata os ovos, o óleo e a laranja."
+}
+]
 }
 ===================================================================================
-
 
 ===================================================================================
 17/12/26
@@ -171,7 +165,8 @@ Dentro do index(componentes/Body/Adm/cadastrar) eu coloquei os input, vão receb
 
 --
 21h30
-A lógica do formulário foi separada do arquivo index.tsx utilizando um  chamado CadastroReceita.ts.
+A lógica do formulário foi separada do arquivo index.tsx utilizando um chamado CadastroReceita.ts.
+
 - useState: cria e controla os estados do formulário, armazenando o nome da receita e as partes cadastradas.
 - nomeReceita: guarda o nome da receita digitado pelo usuário.
 - partes: armazena uma lista com as partes da receita, como Massa, Calda e Recheio.
@@ -180,5 +175,10 @@ A lógica do formulário foi separada do arquivo index.tsx utilizando um  chamad
 - map(): percorre a lista de partes e gera os campos correspondentes na tela.
 - id: identifica cada parte individualmente, permitindo atualizar a parte correta e utilizar a propriedade key no React.
 - index.tsx: fica responsável pela estrutura visual do formulário e pelos campos de entrada.
-- useCadastroReceita.ts: concentra a lógica e o gerenciamento dos dados do formulário.
-===================================================================================
+- # useCadastroReceita.ts: concentra a lógica e o gerenciamento dos dados do formulário.
+
+/===================================================================================
+18/12/26
+--
+10h53
+Comecei a fazer a parte visual do cadastrar (src/componentes/Body/Adm), ainda falta adicionar as coisas coisas para serem cadastradas, mas vou iniciar a parte visual
