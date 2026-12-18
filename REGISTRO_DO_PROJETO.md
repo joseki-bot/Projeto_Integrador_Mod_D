@@ -161,6 +161,11 @@ Ex
 Crei o banco de dados pelo docker e já conseguir colocar a tabela lá, vou colocar umas coisa para preencher a tabela
 
 --
+20h10
 Crei os folder Adm/Cadastrar(componetes/Body) e Adm(paginas). Eles vão se a parte vizual onde vai ser cadastrada a receita
 Ela vai pegar a receita e colocar em um .json, e nela eu mando para o banco de dados
+
+--
+20h57
+Dentro do index(componentes/Body/Adm/cadastrar) eu coloquei os input, vão receber o nome da receira, partes, ingredientes, origen, chef data da criação e outras coisa
 ===================================================================================
