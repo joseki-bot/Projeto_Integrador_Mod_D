@@ -1,6 +1,6 @@
 import { CirclePlus } from "lucide-react";
 import { style } from "./style";
-import { useCadastroReceita } from "./CadastroReceita";
+import { useCadastroReceita } from "./useCadastroReceita";
 
 export function Cadastrar() {
   const {
@@ -14,24 +14,23 @@ export function Cadastrar() {
   return (
     <div className={`${style.caixa} ${style.caixa_Resp}`}>
 
-        <input
-            className={`${style.nome_r} ${style.nome_r_Resp}`}
-
-            type="text"
-            id="nome_receita"
-            placeholder="Digite o nome da receita"
-            value={nomeReceita}
-            onChange={(evento) => setNomeReceita(evento.target.value)}
-        />
+      <div className={`${style.destaque} ${style.destaque_Resp}`}></div>
+      <input
+        className={`${style.nome_r} ${style.nome_r_Resp}`}
+        type="text"
+        id="nome_receita"
+        placeholder="Digite o nome da receita"
+        value={nomeReceita}
+        onChange={(evento) => setNomeReceita(evento.target.value)}
+      />
 
       <div className={`${style.zona_receita} ${style.zona_receita_Resp}`}>
-
         {partes.map((parte, indice) => (
-          <div key={parte.id}>
 
+          <div key={parte.id}>
             <input
-              type="text"
               className={`${style.parte} ${style.parte_Resp}`}
+              type="text"
               placeholder={`Nome da parte ${indice + 1}`}
               value={parte.nome}
               onChange={(evento) =>
@@ -45,26 +44,28 @@ export function Cadastrar() {
               placeholder="Digite os ingredientes dessa parte"
               value={parte.ingredientes}
               onChange={(evento) =>
-                atualizarParte(
-                  parte.id,
-                  "ingredientes",
-                  evento.target.value
-                )
+                atualizarParte(parte.id, "ingredientes", evento.target.value)
               }
             />
 
           </div>
+
         ))}
 
-        <button
-          type="button"
-          onClick={adicionarParte}
-          aria-label="Adicionar parte da receita"
-        >
-          <CirclePlus />
-        </button>
+        <div className={`${style.botao} ${style.botao_Resp}`}>
+          <button
+            type="button"
+            onClick={adicionarParte}
+            aria-label="Adicionar parte da receita"
+          >
+            <CirclePlus />
+          </button>  {/* Fecha a div do botão */}
 
-      </div>
+        </div> {/* Fecha a botao */}
+
+      </div> {/* Fecha a zona_receita */}
+
+      {/* Fecha a caixa */}
     </div>
   );
 }
