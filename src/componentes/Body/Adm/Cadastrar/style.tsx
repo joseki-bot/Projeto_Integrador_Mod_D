@@ -42,6 +42,7 @@ export const style = {
 
   zona_receita: `
     flex
+    flex-col
     items-center
     justify-center
     w-full
@@ -51,11 +52,13 @@ export const style = {
     text-center
     
     bg-[var(--Cor-Lilas-2)]
+    border-2
     rounded-2xl
     text-[var(--Cor-Fonte)]
     text-[1.9vh]
     px-2
     py-1
+    mt-5
 
   `,
 
@@ -73,7 +76,6 @@ export const style = {
   `,
 
   botao:`
-  bg-[var(--Destaque)]
 
   `,
 
