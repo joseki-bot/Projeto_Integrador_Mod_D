@@ -5,6 +5,8 @@ export const style = {
     px-5
     mt-5
     text-[var(--Cor-Fonte)]
+    text-center
+
   `,
 
   destaque:`
@@ -26,29 +28,53 @@ export const style = {
     flex
     items-center
     justify-center
+    text-center
 
     bg-[var(--Cor-Lilas-2)]
     rounded-2xl
+    border-2
+
     text-[var(--Cor-Fonte)]
-    text-[2.3vh]
+    text-[2.4vh]
     px-2
     py-1
   `,
 
   zona_receita: `
-  
+    flex
+    items-center
+    justify-center
+    w-full
   `,
 
   parte: `
-  
+    text-center
+    
+    bg-[var(--Cor-Lilas-2)]
+    rounded-2xl
+    text-[var(--Cor-Fonte)]
+    text-[1.9vh]
+    px-2
+    py-1
+
   `,
 
   ingredientes: `
-  
+    text-center
+
+    bg-[var(--Cor-Lilas-2)]
+    rounded-2xl
+    text-[var(--Cor-Fonte)]
+    text-[1.9vh]
+
+    px-2
+    py-1
+    mt-3  
   `,
 
   botao:`
-  
+  bg-[var(--Destaque)]
+
   `,
 
   /* === RESPONSIVIDADE === */
