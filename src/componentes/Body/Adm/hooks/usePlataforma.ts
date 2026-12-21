@@ -6,8 +6,6 @@ export function usePlataforma() {
   const [plataformaSelecionada, setPlataformaSelecionada] = useState("");
   const [outraPlataforma, setOutraPlataforma] = useState("");
 
-  // Se a pessoa escolher "Outros", usa o texto digitado.
-  // Caso contrário, usa a opção selecionada.
   const valorPlataforma =
     plataformaSelecionada === "Outros"
       ? outraPlataforma

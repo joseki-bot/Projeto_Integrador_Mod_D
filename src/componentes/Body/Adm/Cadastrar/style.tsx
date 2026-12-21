@@ -14,6 +14,7 @@ export const style = {
     flex-col
     items-center
     justify-center
+    overflow-hidder
     gap-5
 
     w-full
@@ -76,8 +77,64 @@ export const style = {
   `,
 
   botao:`
-
+  text-[2rem]
   `,
+
+  plataforma:`
+    text-center
+    
+    bg-[var(--Cor-Lilas-2)]
+    rounded-2xl
+    text-[var(--Cor-Fonte)]
+    text-[1.9vh]
+  
+    px-2
+    py-1
+  `,
+
+  opcao_plataforma:`
+    border-2
+    text-[1.2rem]
+  `,
+
+outros:`
+  flex
+  flex-row
+  justify-center
+  items-center
+  w-full
+  gap-3
+`,
+
+AA:`
+  flex-1
+  min-w-0
+
+  bg-[var(--Cor-Lilas-2)]
+  rounded-2xl
+  px-2
+  py-1
+`,
+
+nome_chef:`
+  w-full
+  min-w-0
+  bg-transparent
+  text-center
+  text-[var(--Cor-Fonte)]
+  text-[1.9vh]
+  outline-none
+`,
+
+data:`
+  w-full
+  min-w-0
+  bg-transparent
+  text-center
+  text-[var(--Cor-Fonte)]
+  text-[1.9vh]
+  outline-none
+`,
 
   /* === RESPONSIVIDADE === */
   caixa_Resp: `
@@ -105,6 +162,10 @@ export const style = {
   `,
 
   botao_Resp:`
+  
+  `,
+
+  opcao_plataforma_Reps:`
   
   `,
 };
