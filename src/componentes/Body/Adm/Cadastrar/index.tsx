@@ -8,6 +8,7 @@ import { usePartesReceita } from "../hooks/usePartesReceita";
 import { usePlataforma } from "../hooks/usePlataforma";
 import { useNomeChef } from "../hooks/useNomeChef";
 import { useDataReceita } from "../hooks/useDataReceita";
+import { useObservacao } from "../hooks/useObservacao";
 
 export function Cadastrar() {
 
@@ -40,6 +41,11 @@ const {
   data,
   setData,
 } = useDataReceita();
+
+const {
+  Obs,
+  setObs,
+} = useObservacao();
 //===================================================================
 
   return (
@@ -161,6 +167,18 @@ const {
             </div> {/* Fecha a div AA */}
 
         </div> {/* Fecha a div do outros */}
+
+
+        <div className={`${style.obs} ${style.obs_Resp}`}>
+          <input
+            className={`${style.obser} ${style.obser_Resp}`}
+            type="text"
+            id="Obs"
+            placeholder="Observação"
+            value={Obs}
+            onChange={(evento) => setObs(evento.target.value)}
+          />
+        </div> {/* Fecha a div obs */}
 
       </div> {/* Fecha a div destaque */}
 
