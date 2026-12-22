@@ -101,7 +101,7 @@ const {
               onClick={adicionarParte}
               aria-label="Adicionar parte da receita"
             >
-              <CirclePlus />
+              <CirclePlus className= {`${style.b} ${style.b_Resp}`} />
             </button>
           </div> {/* Fecha a div do botão */}
 

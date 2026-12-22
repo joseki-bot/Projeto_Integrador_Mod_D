@@ -23,8 +23,6 @@ export const style = {
     bg-[var(--Cor-Ciano-2)]
   `,
 
-  // === NOME DA RECEITA ===
-
   nome_r: `
     flex
     items-center
@@ -38,8 +36,6 @@ export const style = {
     px-2
     py-1
   `,
-
-  // === PARTES E INGREDIENTES ===
 
   zona_receita: `
     flex
@@ -73,10 +69,11 @@ export const style = {
   `,
 
   botao: `
-    text-[2rem]
   `,
 
-  // === PLATAFORMA ===
+  b:`
+    text-[2rem]
+  `,
 
   plataforma: `
     text-center
@@ -92,8 +89,6 @@ export const style = {
     border-2
     text-[1.2rem]
   `,
-
-  // === OUTROS DADOS ===
 
   outros: `
     flex
@@ -133,8 +128,6 @@ export const style = {
     outline-none
   `,
 
-  // === OBSERVAÇÃO ===
-
   obs: `
     flex
     w-full
@@ -157,18 +150,25 @@ export const style = {
   // === RESPONSIVIDADE ===
 
   caixa_Resp: `
+    md:px-15
+    md:mt-10
 
   `,
 
   destaque_Resp: `
-
+    md:p-10
+    md:gap-7
   `,
 
   nome_r_Resp: `
-
+    md:px-3
+    md:py-2
   `,
 
   zona_receita_Resp: `
+  md:grid
+  md:grid-cols-2
+  md:gap-y-5
 
   `,
 
@@ -184,6 +184,10 @@ export const style = {
 
   `,
 
+  b_Resp:`
+  size-10
+  `,
+
   plataforma_Resp: `
 
   `,
@@ -193,7 +197,8 @@ export const style = {
   `,
 
   outros_Resp: `
-
+    md:gap-10
+    md:px-10
   `,
 
   AA_Resp: `
@@ -209,6 +214,7 @@ export const style = {
   `,
 
   obs_Resp: `
+    md:px-10
 
   `,
 
