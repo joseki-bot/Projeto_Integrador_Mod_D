@@ -61,7 +61,7 @@ export const style = {
     flex-col
     items-center
     w-full
-    gap-3
+    gap-1
   `,
 
   ingredientes: `
