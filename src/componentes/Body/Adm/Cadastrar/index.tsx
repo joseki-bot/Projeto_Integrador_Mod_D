@@ -65,7 +65,10 @@ const {
         <div className={`${style.zona_receita} ${style.zona_receita_Resp}`}>
 
           {partes.map((parte, indice) => (
-            <div key={parte.id}>
+            <div 
+              key={parte.id}
+              className={`${style.item_parte} ${style.item_parte_Resp}`}
+            >
 
               <input
                 className={`${style.parte} ${style.parte_Resp}`}
