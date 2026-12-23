@@ -22,6 +22,7 @@ export function Cadastrar() {
     partes,
     adicionarParte,
     atualizarParte,
+    quantidadeIngredientes,
   } = usePartesReceita();
 
   const {
@@ -93,6 +94,12 @@ const {
                   )
                 }
               />
+              
+              {parte.ingredientes.includes(",") && (
+                <p className={style.aviso_ingredientes}>
+                  Separe os ingredientes: digite um por linha, sem usar vírgulas.
+                </p>
+              )}
 
               {/* Fecha a div de cada parte */}
             </div> 

@@ -155,6 +155,14 @@ export const style = {
     outline-none
   `,
 
+  aviso_ingredientes: `
+    w-full
+    text-center
+    text-red-500
+    text-sm
+    font-semibold
+  `,
+
   // === RESPONSIVIDADE ===
 
   caixa_Resp: `

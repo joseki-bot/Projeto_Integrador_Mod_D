@@ -184,9 +184,17 @@ A lógica do formulário foi separada do arquivo index.tsx utilizando um chamado
 Comecei a fazer a parte visual do cadastrar (src/componentes/Body/Adm), ainda falta adicionar as coisas coisas para serem cadastradas, mas vou iniciar a parte visual
 ===================================================================================
 
-
 ===================================================================================
 22/12/26
 --
 17h00
 Fiz a responsividade para tablet e monitores do Cadastrar (src/componentes/Body/Adm). Vou ver se amanhã eu começo a fazer para pegar as informação que for digitada e mandar para o banco
+===================================================================================
+
+===================================================================================
+23/12/26
+
+--
+15h26
+Começei a fazer as coisas para mandar oque o usúario digitou no Adicionar e mandar para o banco.
+Fiz um post(Back/routes.js) para poder mandar oque foi escrevido para o banco
